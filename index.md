@@ -9,6 +9,7 @@ A weekly briefing on AI developments in educational technology, with a focus on 
 
 ## Briefings
 
+- [13 December 2026](./briefings/2026-12-13.html)
 - [6 December 2026](./briefings/2026-12-06.html)
 - [20 September 2026](./briefings/2026-09-20.html)
 - [13 September 2026](./briefings/2026-09-13.html)
